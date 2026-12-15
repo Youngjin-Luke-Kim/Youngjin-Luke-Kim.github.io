@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Joined Keysight Technologies as a PhD Intern in Agentic AI (LLM Modeling Agent)
+Returning to Keysight Technologies as a PhD Intern in Agentic AI (LLM Modeling Agent)

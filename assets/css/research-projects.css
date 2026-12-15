@@ -369,3 +369,4 @@ html[data-theme="dark"] #research-projects {
 html[data-theme="dark"] #research-projects .openwave-logo { filter: invert(1); mix-blend-mode: screen; }
 #research-projects .intro .mission { font-family: var(--display); }
 #research-projects .openwave-note { margin-top: 1rem; color: var(--muted-ink); font: .95rem/1.4 var(--display); }
+#research-projects .openwave-intro { margin-bottom: .6rem; font: 600 clamp(2.5rem, 7.6vw, 5.6rem)/.97 var(--display); letter-spacing: -.03em; }

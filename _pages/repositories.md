@@ -62,7 +62,7 @@ nav_order: 4
           <li>Will connect the agent to simulation and optimization tools so engineers can inspect its choices, revise a configuration, and reproduce a run.</li>
           <li>Will benchmark the agent against expert-configured workflows, measuring task completion and model quality under a compute budget.</li>
         </ul>
-        <a href="{{ '/projects/' | relative_url }}#research-agents">Agentic workflow research</a>
+        <a href="{{ '/research/' | relative_url }}#research-agents">Agentic workflow research</a>
       </div>
     </div>
   </div>
@@ -83,7 +83,7 @@ nav_order: 4
           <li>Develop meta-learning systems for automatic model scaling and connectivity optimization across GNN, FNO, and Transformer architectures</li>
           <li>Build frameworks for autonomous model discovery, enabling neural networks to self-optimize topology based on real-time training feedback</li>
         </ul>
-        <a href="{{ '/projects/' | relative_url }}#research-ml">ML prediction research</a>
+        <a href="{{ '/research/' | relative_url }}#research-ml">ML prediction research</a>
       </div>
     </div>
   </div>

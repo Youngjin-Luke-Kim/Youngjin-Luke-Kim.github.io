@@ -46,7 +46,7 @@
       description:
         - Built OpenEYE, a differentiable framework for signal integrity optimization in 2.5D IC interconnects, using custom CUDA kernels, achieving 37x faster forward analysis than a commercial tool.
         - Building DiSCO, a framework for signal and power integrity co-optimization in 2.5D IC interconnects, optimizing chiplet PHY settings (TX/RX equalizers, drivers) under crosstalk and shared-PDN coupling.
-        - Developing MosaicGR, a heterogeneous CPU-GPU routing engine with CPU-guided adaptive scheduling.
+        - Developing WeaveGR, a heterogeneous CPU-GPU routing engine with CPU-guided adaptive scheduling.
     - title: Intern, Controller Development
       institution: Samsung Memory Division, Signal Processing Task Group, Hwaseong, South Korea
       year: Sep 2024 - Jan 2025

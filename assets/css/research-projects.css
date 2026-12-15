@@ -365,3 +365,7 @@ html[data-theme="dark"] #research-projects {
   }
   #research-projects .package-index a { font-size: 1rem; }
 }
+#research-projects .openwave-logo { display: block; width: clamp(16rem, 44vw, 28rem); height: auto; margin: 0 auto 1.4rem; mix-blend-mode: multiply; }
+html[data-theme="dark"] #research-projects .openwave-logo { filter: invert(1); mix-blend-mode: screen; }
+#research-projects .intro .mission { font-family: var(--display); }
+#research-projects .openwave-note { margin-top: 1rem; color: var(--muted-ink); font: .95rem/1.4 var(--display); }

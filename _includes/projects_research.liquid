@@ -1,8 +1,10 @@
 <div id="research-projects">
   <section class="intro" aria-labelledby="packaging-headline">
+    <img class="openwave-logo" src="{{ '/assets/img/research-projects/openwave.png' | relative_url }}" width="740" height="174" alt="OpenWAVE">
     <h1 id="packaging-headline">Fast-forwarding advanced packaging.</h1>
     <p class="design-question">How can we find a better design, faster?</p>
-    <p class="mission">We accelerate simulation, predict electrical response, and use the results to guide the next design change in advanced packaging and physical design.</p>
+    <p class="mission"><a href="https://github.com/Youngjin-Luke-Kim/OpenWAVE">OpenWAVE</a> accelerates signal and power integrity simulation in advanced packaging and uses the results to guide the next design change.</p>
+    <p class="openwave-note">Open source on <a href="https://github.com/Youngjin-Luke-Kim/OpenWAVE">GitHub</a>.</p>
   </section>
 
 <section class="research package-research" id="package-map" aria-labelledby="package-map-heading">
@@ -144,7 +146,7 @@
       <article class="story-chapter" id="research-decap">
         <div class="chapter-copy">
           <p class="chapter-bridge">Once the eye included power, it could guide choices inside the power network.</p>
-          <h3>BlockCAP</h3>
+          <h3>CAPtain</h3>
           <p class="chapter-question">Which capacitor actually improves the link?</p>
           <ul><li><strong>Gap.</strong> A better impedance profile can still leave the receiver with little extra margin.</li><li><strong>Approach.</strong> We differentiate through capacitor selection to the eye, then independently re-evaluate the selected discrete design.</li></ul>
         </div>
@@ -161,7 +163,7 @@
       <article class="story-chapter" id="research-patterns">
         <div class="chapter-copy">
           <p class="chapter-bridge">After opening the eye through design, we turned the search around.</p>
-          <h3>GPU-Bit</h3>
+          <h3>BitVirus</h3>
           <p class="chapter-question">What input would close the eye?</p>
           <ul><li><strong>Gap.</strong> A pattern found with a linear channel model can miss stress caused by supply-dependent timing.</li><li><strong>Approach.</strong> We search with the coupled model and replay the resulting bit sequence in transient simulation.</li></ul>
         </div>
@@ -191,7 +193,7 @@
       <article class="story-chapter" id="research-mosaic">
         <div class="chapter-copy">
           <p class="chapter-bridge">We brought the same question about where to spend compute to routing.</p>
-          <h3>MosaicGR</h3>
+          <h3>WeaveGR</h3>
           <p class="chapter-question">How should CPUs and GPUs share the work?</p>
           <ul><li><strong>Gap.</strong> Routes proposed in parallel can compete for the same routing space.</li><li><strong>Approach.</strong> GPUs generate candidates, then CPUs score and accept them against the latest congestion state.</li></ul>
         </div>

@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Projects
-permalink: /projects/
+title: Research
+permalink: /research/
 description: Research on faster design and validation for 2.5D and 3D systems.
 nav: true
 nav_order: 3

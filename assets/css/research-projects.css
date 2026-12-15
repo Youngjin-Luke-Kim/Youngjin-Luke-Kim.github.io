@@ -67,7 +67,7 @@ html[data-theme="dark"] #research-projects {
   margin-inline: auto;
   text-wrap: balance;
   font-family: var(--display);
-  font-size: clamp(2.5rem, 7.6vw, 5.6rem);
+  font-size: clamp(2.25rem, 5.5vw, 4.3rem);
   font-weight: 600;
   line-height: 0.97;
   letter-spacing: -0.03em;
@@ -827,6 +827,6 @@ html[data-theme="dark"] #research-projects .openwave-logo {
 }
 #research-projects .openwave-intro {
   margin-bottom: 0.6rem;
-  font: 600 clamp(2.5rem, 7.6vw, 5.6rem) / 0.97 var(--display);
+  font: 600 clamp(2.25rem, 5.5vw, 4.3rem) / 0.97 var(--display);
   letter-spacing: -0.03em;
 }

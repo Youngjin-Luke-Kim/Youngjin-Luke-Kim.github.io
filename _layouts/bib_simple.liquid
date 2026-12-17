@@ -1,0 +1,32 @@
+---
+---
+<div id="{{ entry.key }}">
+  {%- for author in entry.author_array -%}
+    {%- unless forloop.first -%}
+      {%- if forloop.last %} and {% else %}, {% endif -%}
+    {%- endunless -%}
+    {%- if site.scholar.last_name contains author.last and site.scholar.first_name contains author.first -%}
+      <strong
+        ><u>
+          {{- author.first }}
+          {{ author.last -}}
+        </u></strong
+      >
+    {%- else -%}
+      {{ author.first }}
+      {{ author.last }}
+    {%- endif -%}
+  {%- endfor -%}
+  , "{{ entry.title }}",
+  {% if entry.type == 'article' -%}
+    <em>{{ entry.journal }}</em>
+  {%- else -%}
+    {{- entry.booktitle | regex_replace: '(\([A-Z][A-Z-][A-Z-]+\))', '<strong>\1</strong>' -}}
+  {%- endif -%}
+  , {{ entry.year }}
+  {%- assign url = entry.html | default: entry.related_url -%}
+  {%- if entry.doi %}{% assign url = entry.doi | prepend: 'https://doi.org/' %}{% endif -%}
+  {%- if url %}
+    (<a href="{{ url | relative_url }}">link</a>)
+  {%- endif %}
+</div>
